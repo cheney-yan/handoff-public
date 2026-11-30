@@ -4,6 +4,7 @@ Published, shareable artifacts exported from AI conversations. Each links to a
 polished page; the full (unredacted) bundle lives in the private store.
 
 ## Artifacts
+- [ChatGPT 与 Codex「合并」说法核查（核验日期 2026-11-30）](./artifacts/2026-11-30-chatgpt-codex-merge-claims/) — research-analysis
 - [圣诞前悉尼 IT / AI / DevOps 线下活动（2026-12-02 至 12-17，逐条核实）](./artifacts/2026-11-28-syd-xmas-ai-dev-meetups-v2/) — research-analysis
 - [圣诞前悉尼 IT / AI 线下活动清单（2026-11-28 至 12-24，逐条核实）](./artifacts/2026-11-28-syd-xmas-ai-dev-meetups/) — research-analysis
 - [2026 黑五（澳洲 / 悉尼）：AI 与开发者软件，哪些是真优惠（2026-11-26 核验）](./artifacts/2026-11-26-black-friday-au-ai-dev/) — research-analysis
