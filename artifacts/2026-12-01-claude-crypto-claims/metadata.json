@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-01-claude-crypto-claims",
+  "title": "Claude 「攻破 P-256 / RSA-2048」传闻核实",
+  "date": "2026-12-01",
+  "requested_by": "Vincent Lin",
+  "chat": "DevOps & SRE",
+  "sources": [
+    {"title": "Steve Weis, RSA-896", "url": "https://saweis.net/posts/rsa-896.html", "date": "2026-09-19"},
+    {"title": "Sublime Coding, The RSA-2048 Rumor: What's Real and What to Check", "url": "https://sublimecoding.com/blog/rsa-2048-ai-rumor-what-is-real", "date": "2026-11-29"},
+    {"title": "ALFW, The RSA-2048 Rumor Has No Public Proof", "url": "https://alfw.ai/article/rsa-2048-cracked-claim-no-factors-no-lab", "date": "2026-11"},
+    {"title": "OnChainBeat, German agency reviews claim that RSA-2048 was broken", "url": "https://onchainbeat.com/news/2026/11/german-agency-reviews-claim-that-rsa-2048-was-broken", "date": "2026-11-30"},
+    {"title": "AImagazine, Anthropic says Claude cracked the NIST P-256 seed mystery", "url": "https://aimagazine.blog/anthropic-says-claude-cracked-the-decades-old-nist-p-256-seed-mystery-in-under-30-minutes-it-was-a-1997-timestamp-not-a-backdoor", "date": "2026-10"},
+    {"title": "CellCog, Claude Solves the NIST Curve Seed Mystery", "url": "https://cellcog.ai/blog/claude-ecdsa-curve-seeds/", "date": "2026-10"},
+    {"title": "Craig Gidney, factoring RSA-2048 with under a million noisy qubits", "url": "https://arxiv.org/html/2505.15917", "date": "2025"},
+    {"title": "The Quantum Insider, Alice & Bob estimates 22,593 qubits to break RSA-2048", "url": "https://thequantuminsider.com/2026/10/29/alice-bob-22593-qubits-break-rsa-2048", "date": "2026-10-29"},
+    {"title": "Yam 新闻, 傳Claude破解RSA 至今查無證據", "url": "https://n.yam.com/Article/20261130662661", "date": "2026-11-30"}
+  ]
+}
