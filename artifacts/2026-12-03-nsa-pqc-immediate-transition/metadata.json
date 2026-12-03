@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-03-nsa-pqc-immediate-transition",
+  "title": "NSA「立即迁移后量子密码」公告核验：对 DevOps/SRE 意味着什么",
+  "date": "2026-12-03",
+  "requested_by": "Cheney",
+  "chat": "DevOps & SRE",
+  "sources": [
+    {"title": "NSA press release: Advises Immediate Transition to Post-Quantum Cryptography", "url": "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation", "date": "2026-12-02"},
+    {"title": "NSA advisory PP-26-4956, Immediate Actions to Push Toward Post-Quantum", "url": "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF", "date": "2026-12"},
+    {"title": "NSA Post-Quantum Cryptography Resource Hub", "url": "https://nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/", "date": "2026"},
+    {"title": "NIST IR 8547 (initial public draft)", "url": "https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8547.ipd.pdf", "date": "2024"},
+    {"title": "IETF RFC 10024, PQ/T Hybrid Key Agreement for TLS 1.3", "url": "https://datatracker.ietf.org/doc/rfc10024/", "date": "2026-08"},
+    {"title": "OpenSSH release notes", "url": "https://www.openssh.com/releasenotes.html", "date": "2026"},
+    {"title": "CNBC, NSA urges faster encryption upgrades as AI discovery raises security risks", "url": "https://cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html", "date": "2026-12-02"},
+    {"title": "MLQ.ai, NSA urges immediate shift to post-quantum encryption (secondary)", "url": "https://mlq.ai/news/nsa-urges-immediate-shift-to-post-quantum-encryption-ahead-of-jan-1-cnsa-20-deadline", "date": "2026-12-02"},
+    {"title": "Craig Gidney, factoring RSA-2048 with under a million noisy qubits", "url": "https://arxiv.org/html/2505.15917", "date": "2025"}
+  ]
+}
