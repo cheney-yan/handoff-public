@@ -4,6 +4,7 @@ Published, shareable artifacts exported from AI conversations. Each links to a
 polished page; the full (unredacted) bundle lives in the private store.
 
 ## Artifacts
+- [Telegram 与 WhatsApp 隐私对比：号码对群友可见吗？内容谁能读？（2026-12-04 核验，WhatsApp 部分未核实）](./artifacts/2026-12-04-telegram-whatsapp-privacy/) — research-analysis
 - [NSA「立即迁移后量子密码」公告核验：对 DevOps/SRE 意味着什么（2026-12-03）](./artifacts/2026-12-03-nsa-pqc-immediate-transition/) — research-analysis
 - [Claude 「攻破 P-256 / RSA-2048」传闻核实（2026-12-01）](./artifacts/2026-12-01-claude-crypto-claims/) — research-analysis
 - [ChatGPT 与 Codex「合并」说法核查（核验日期 2026-11-30）](./artifacts/2026-11-30-chatgpt-codex-merge-claims/) — research-analysis

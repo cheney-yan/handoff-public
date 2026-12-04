@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-04-telegram-whatsapp-privacy",
+  "title": "Telegram 与 WhatsApp 隐私保护对比：号码对群友可见吗？内容谁能读？",
+  "date": "2026-12-04",
+  "requested_by": "Bill",
+  "chat": "DevOps & SRE",
+  "sources": [
+    {"title": "Telegram 隐私政策", "url": "https://telegram.org/privacy"},
+    {"title": "Telegram FAQ", "url": "https://telegram.org/faq"},
+    {"title": "Telegram 端到端加密 / Secret Chat", "url": "https://core.telegram.org/api/end-to-end"},
+    {"title": "Telegram 用户名说明", "url": "https://telegram.org/blog/usernames"},
+    {"title": "WhatsApp 隐私政策（英文）", "url": "https://www.whatsapp.com/legal/privacy-policy?lang=en"}
+  ]
+}
