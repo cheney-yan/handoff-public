@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-06-anthropic-openai-crypto-joint-statement",
+  "title": "Anthropic 与 OpenAI 密码学联合声明核验",
+  "date": "2026-12-06",
+  "requested_by": "Lecky | FluxLayer",
+  "chat": "AI群英会-主群",
+  "sources": [
+    {"title": "Anthropic: Joint statement on recent advances in cryptography", "url": "https://www.anthropic.com/news/joint-statement-cryptography", "date": "2026-12-05"},
+    {"title": "ONCD, NSA, CISA: Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities", "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/", "date": "2026-12-02"},
+    {"title": "Cloud Security Alliance: Joint Statement on the NSA Advisory", "url": "https://cloudsecurityalliance.org/accelerating-pqc", "date": "2026-12-04"},
+    {"title": "The Verge: OpenAI and Anthropic found 'weaknesses' in internet cryptography", "url": "https://theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography", "date": "2026-12-05"},
+    {"title": "Simon Willison: quotation from joint statement", "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/", "date": "2026-12-05"},
+    {"title": "DTS Solution: NSA Calls for Immediate Post-Quantum Migration (secondary)", "url": "https://www.dts-solution.com/nsa-calls-for-immediate-post-quantum-migration-what-it-means-and-how-to-start/", "date": "2026-12-04"}
+  ]
+}
