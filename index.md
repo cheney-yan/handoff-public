@@ -4,6 +4,7 @@ Published, shareable artifacts exported from AI conversations. Each links to a
 polished page; the full (unredacted) bundle lives in the private store.
 
 ## Artifacts
+- [pstack 是怎么工作的（交互式研究页）](./artifacts/2026-12-06-pstack-interactive/) — engineering-prd
 - [Anthropic 与 OpenAI 密码学联合声明核验（2026-12-06）](./artifacts/2026-12-06-anthropic-openai-crypto-joint-statement/) — research-analysis
 - [Telegram 与 WhatsApp 隐私对比：号码对群友可见吗？内容谁能读？（2026-12-04 核验，WhatsApp 部分未核实）](./artifacts/2026-12-04-telegram-whatsapp-privacy/) — research-analysis
 - [NSA「立即迁移后量子密码」公告核验：对 DevOps/SRE 意味着什么（2026-12-03）](./artifacts/2026-12-03-nsa-pqc-immediate-transition/) — research-analysis

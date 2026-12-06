@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>pstack</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Google+Sans+Text:wght@400;500&family=Roboto+Mono&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,300..500,0..1,0&display=swap">
+<style>
+:root{--bg:#fff;--surface:#f0f4f9;--hover:#dde3ea;--active:#d3e3fd;--text:#1f1f1f;--text2:#444746;--outline:#c4c7c5;--accent:#0b57d0;--ok:#146c2e;--warn:#b26a00;--bad:#b3261e;--font:"Google Sans Text","Google Sans",Roboto,system-ui,"PingFang SC","Microsoft YaHei",sans-serif;--disp:"Google Sans",var(--font);--mono:"Roboto Mono",Menlo,monospace;--ease:cubic-bezier(.2,0,0,1)}
+@media(prefers-color-scheme:dark){:root{--bg:#131314;--surface:#1e1f20;--hover:#2d2f31;--active:#004a77;--text:#e3e3e3;--text2:#c4c7c5;--outline:#444746;--accent:#a8c7fa;--ok:#6dd58c;--warn:#f5c26b;--bad:#f2b8b5}}
+*{box-sizing:border-box}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+.ms{font-family:"Material Symbols Outlined";font-size:20px;line-height:1;vertical-align:-4px;font-variation-settings:"FILL" 0,"wght" 400}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent}
+code{font-family:var(--mono);font-size:.9em;background:var(--surface);padding:1px 6px;border-radius:6px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;align-items:center;gap:10px;padding:10px 20px;border-bottom:1px solid var(--surface)}
+header .t{font-family:var(--disp);font-size:20px;font-weight:500;color:var(--text2)}
+header .sp{flex:1}
+nav.toc{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.toc a{font-size:13px;color:var(--text2);text-decoration:none;padding:6px 10px;border-radius:14px;white-space:nowrap}
+nav.toc a:hover{background:var(--hover)}
+main{max-width:1080px;margin:0 auto;padding:16px 20px 90px}
+h1{font-family:var(--disp);font-size:clamp(30px,5vw,46px);font-weight:500;line-height:1.15;margin:16px 0 6px;background:linear-gradient(74deg,#4285f4,#9b72cb 45%,#d96570);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--text2);margin:0 0 20px;font-size:17px}
+h2{font-family:var(--disp);font-weight:500;font-size:22px;margin:44px 0 6px;scroll-margin-top:70px}
+.lead{color:var(--text2);margin:0 0 14px;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+.chip{border:1px solid var(--outline);border-radius:18px;padding:6px 14px;font-size:14px;transition:background .2s}
+.chip:hover{background:var(--hover)}.chip.on{background:var(--active);border-color:transparent;color:var(--accent);font-weight:500}
+.card{background:var(--surface);border-radius:16px;padding:18px 20px;margin:12px 0;animation:up .35s var(--ease) both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.card h3{margin:0 0 6px;font-family:var(--disp);font-weight:500;font-size:18px}
+.pane{background:var(--bg);border-radius:12px;padding:12px 14px;border:1px solid var(--surface)}
+.pane b.k{display:block;font-size:12px;letter-spacing:.5px;text-transform:uppercase;color:var(--text2);margin-bottom:6px}
+.grid2{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.grid3{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.stat{background:var(--surface);border-radius:14px;padding:14px 16px}
+.stat .n{font-family:var(--disp);font-size:30px;font-weight:500;color:var(--accent)}
+.stat .l{font-size:13px;color:var(--text2)}
+.src{font-size:13px;color:var(--text2)}.src a{color:var(--accent);text-decoration:none}
+sup.s{font-size:11px;color:var(--accent);cursor:help}
+/* layers diagram */
+.layers{display:flex;flex-direction:column;gap:8px}
+.layer{display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:14px;background:var(--surface);cursor:pointer;border:2px solid transparent;transition:border-color .2s,background .2s}
+.layer.on{border-color:var(--accent);background:var(--active)}
+.layer .n{font-family:var(--disp);font-size:28px;font-weight:500;color:var(--accent);min-width:48px}
+.layer .t{font-weight:500}.layer .d{font-size:13px;color:var(--text2)}
+.layer .arrow{margin-left:auto;color:var(--text2)}
+/* flow player */
+.player{background:var(--surface);border-radius:16px;padding:16px 18px}
+.track{display:flex;gap:6px;margin-bottom:12px}
+.track i{flex:1;height:6px;border-radius:3px;background:var(--hover);transition:background .3s}
+.track i.done{background:var(--accent)}
+.stage{min-height:150px}
+.stage .who{font-size:12px;color:var(--text2);text-transform:uppercase;letter-spacing:.5px}
+.stage .what{font-family:var(--disp);font-size:20px;font-weight:500;margin:2px 0 6px}
+.stage .ev{font-size:14px}
+.stage .ev .q{font-family:var(--mono);font-size:12.5px;background:var(--bg);border-radius:10px;padding:10px 12px;margin:8px 0;white-space:pre-wrap;color:var(--text)}
+.ctl{display:flex;gap:8px;align-items:center;margin-top:12px}
+.btn{height:36px;padding:0 14px;border-radius:18px;background:var(--bg);border:1px solid var(--outline);display:inline-flex;align-items:center;gap:6px;font-size:14px}
+.btn:hover{background:var(--hover)}.btn.p{background:var(--accent);color:var(--bg);border-color:transparent}
+.ctl .pos{margin-left:auto;font-size:13px;color:var(--text2)}
+/* counterfactual */
+.cf .row{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--bg)}
+.cf .row:last-child{border:0}
+.sw{width:40px;height:22px;border-radius:11px;background:var(--outline);position:relative;flex:0 0 auto;transition:background .2s}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .2s var(--ease)}
+.sw.on{background:var(--accent)}.sw.on::after{transform:translateX(18px)}
+.cf .lbl{flex:1}.cf .lbl b{display:block;font-weight:500}.cf .lbl span{font-size:13px;color:var(--text2)}
+.verdict{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--bg);font-size:14px;transition:background .3s}
+.verdict.bad{background:color-mix(in srgb,var(--bad) 12%,var(--bg))}
+.verdict.ok{background:color-mix(in srgb,var(--ok) 12%,var(--bg))}
+/* ladder */
+.ladder{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.rung{background:var(--surface);border-radius:14px;padding:12px 14px;cursor:pointer;border:2px solid transparent}
+.rung.on{border-color:var(--accent);background:var(--active)}
+.rung .k{font-size:12px;color:var(--text2)}.rung .t{font-weight:500}
+.rungd{margin-top:10px;font-size:14px}
+.rungd ol{margin:6px 0 0;padding-left:20px}
+/* matrix */
+.tw{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px}
+th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--surface)}
+th{font-weight:500;color:var(--text2)}
+td.h{white-space:nowrap;font-weight:500}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.ok{background:var(--ok)}.warn{background:var(--warn)}.bad{background:var(--bad)}.na{background:var(--outline)}
+.cards{display:none;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.cards .card{min-width:84%;scroll-snap-align:start;margin:0}
+.cards dt{color:var(--text2);font-size:12px;margin-top:8px}.cards dd{margin:0;font-size:14px}
+/* timeline */
+.tl{position:relative;padding-left:20px;border-left:2px solid var(--hover);margin:8px 0 0 8px}
+.tn{position:relative;padding:4px 0 14px;cursor:pointer}
+.tn::before{content:"";position:absolute;left:-26px;top:10px;width:10px;height:10px;border-radius:50%;background:var(--outline);border:2px solid var(--bg)}
+.tn.on::before{background:var(--accent);transform:scale(1.3)}
+.tn .d{font-size:12px;color:var(--text2)}.tn .t{font-weight:500}
+.tn .x{display:none;font-size:14px;color:var(--text);margin-top:4px}
+.tn.on .x{display:block}
+/* wizard */
+.wz .q{font-family:var(--disp);font-size:18px;font-weight:500;margin:0 0 10px}
+.wz .opts{display:flex;flex-wrap:wrap;gap:8px}
+.wz .res{margin-top:10px;padding:12px 14px;background:var(--bg);border-radius:12px;font-size:14px}
+.wz .res code{background:var(--surface)}
+/* principles */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.pp{background:var(--surface);border-radius:12px;padding:10px 12px;font-size:13px;cursor:pointer;border:2px solid transparent}
+.pp.on{border-color:var(--accent);background:var(--active)}
+.pp b{display:block;font-weight:500;font-size:14px}
+.pp .g{font-size:11px;color:var(--text2);text-transform:uppercase;letter-spacing:.5px}
+.ppd{margin-top:10px;padding:12px 14px;background:var(--surface);border-radius:12px;font-size:14px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,20px);background:#3c4043;color:#fff;padding:10px 16px;border-radius:8px;font-size:13px;opacity:0;transition:.25s;z-index:9;max-width:90vw}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.deepbar{display:flex;gap:6px;margin:4px 0 10px}
+.deepbar button{font-size:12px;padding:3px 10px;border-radius:12px;background:var(--bg);border:1px solid var(--outline);color:var(--text2)}
+.deepbar button.on{background:var(--active);color:var(--accent);border-color:transparent}
+@media(max-width:800px){.grid2{grid-template-columns:1fr}.ladder{grid-template-columns:1fr}.tw{display:none}.cards{display:flex}header{padding:8px 12px}main{padding:12px 14px 90px}.layer .n{font-size:22px;min-width:36px}.stage .what{font-size:18px}}
+</style>
+</head>
+<body>
+<header><span class="ms" style="font-size:24px;color:#9b72cb">auto_awesome</span><span class="t">Research</span><span class="sp"></span>
+<nav class="toc"><a href="#what">是什么</a><a href="#how">怎么跑</a><a href="#why">为什么</a><a href="#cmp">和谁比</a><a href="#evo">演化</a><a href="#when">选哪个</a><a href="#pr">原则</a></nav></header>
+<main>
+<h1>pstack 是怎么工作的</h1>
+<p class="sub" id="oneliner"></p>
+<div class="grid3" id="stats"></div>
+<p class="lead" style="margin-top:4px"><span class="ms" style="color:var(--accent)">auto_awesome</span> 页面上任何带「追问」的地方都能点开，让模型基于仓库源码深挖、解释原因、做对比或核实证据；也可以选中一段文字追问。</p>
+<p class="src">数据来自仓库本身（cursor/plugins @ ab87fbc，2026-12-05）和 GitHub commits API；微信文章只用来定题，所有结论都回到源码核对过。</p>
+
+<h2 id="what">一、是什么：四层结构</h2>
+<p class="lead">点一层看它里面有什么。pstack 不是 60 个平铺的命令，而是一个入口 + 路由 + 原语 + 原则的四层塔。</p>
+<div class="layers" id="layers"></div>
+<div class="card" id="layerd"></div>
+
+<h2 id="how">二、怎么跑：一次 <code>/poteto-mode</code> 修 bug</h2>
+<p class="lead">用真实的 bug-fix playbook 走一遍。每一步右边是源码里要求交出的证据。</p>
+<div class="player" id="player"></div>
+
+<h2 id="why">三、为什么这样设计：把假设关掉看看</h2>
+<p class="lead">pstack 的三条核心假设。关掉任何一条，看作者认为会发生什么（根据 README 与 correct / prove-it-works 原文推断）。</p>
+<div class="card cf" id="cf"></div>
+<h3 style="font-family:var(--disp);font-weight:500;font-size:17px;margin:22px 0 6px">「纠错」的抽象阶梯：从一句提醒到编译不过</h3>
+<p class="lead"><code>/correct</code> 的核心：同一类错误按"从硬到软"消灭。点一级看它怎么做。</p>
+<div class="ladder" id="ladder"></div>
+<div class="rungd card" id="rungd"></div>
+
+<h2 id="cmp">四、和谁比：pstack vs Matt Pocock vs Superpowers</h2>
+<p class="lead">三套都是"agent 工程纪律"的 skill 包，但切的阶段不同。点维度筛选；手机上横向滑动。</p>
+<div class="chips" id="dimchips"></div>
+<div class="tw"><table id="matrix"></table></div>
+<div class="cards" id="mcards"></div>
+
+<h2 id="evo">五、演化：179 次提交，6 个半月</h2>
+<p class="lead">点节点看那次改了什么、为什么重要。来源：GitHub commits API，path=pstack。</p>
+<div class="tl" id="tl"></div>
+
+<h2 id="when">六、我该用哪个？</h2>
+<p class="lead">回答两个问题，给出建议（来自 README 的定位 + 微信作者的分工经验，标注了哪句是谁说的）。</p>
+<div class="card wz" id="wz"></div>
+
+<h2 id="pr">七、24 条原则：点一条看全文摘要</h2>
+<p class="lead">原则在 <code>poteto-mode</code> 里只有一行索引，触发时才读全文。这是它省上下文的办法。</p>
+<div class="pgrid" id="pgrid"></div>
+<div class="ppd" id="ppd">点一条原则。</div>
+
+<h2>来源</h2>
+<ol class="src" id="srcs"></ol>
+</main>
+<div class="toast" id="toast"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+<script src="corpus.js" defer></script>
+<script src="ask.js"></script>
+</body>
+</html>
