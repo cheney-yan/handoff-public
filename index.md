@@ -4,6 +4,7 @@ Published, shareable artifacts exported from AI conversations. Each links to a
 polished page; the full (unredacted) bundle lives in the private store.
 
 ## Artifacts
+- [2026-12-01 至 12-12 公开网络安全事件回顾（防御视角，核实版）](./artifacts/2026-12-12-cyber-incidents-review/) — research-analysis
 - [Claude Duet 与 Meta Muse 对比：状态、功能、价格、隐私与选择建议（2026-12-11 核实）](./artifacts/2026-12-11-claude-duet-vs-meta-muse/) — research-analysis
 - [pstack 是怎么工作的（交互式研究页）](./artifacts/2026-12-06-pstack-interactive/) — engineering-prd
 - [Anthropic 与 OpenAI 密码学联合声明核验（2026-12-06）](./artifacts/2026-12-06-anthropic-openai-crypto-joint-statement/) — research-analysis

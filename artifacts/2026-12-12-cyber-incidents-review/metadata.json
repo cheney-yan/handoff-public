@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-12-cyber-incidents-review",
+  "title": "2026-12-01 至 12-12 公开网络安全事件回顾（防御视角，核实版）",
+  "date": "2026-12-12",
+  "chat": "微信群",
+  "sources": [
+    "https://skylancesecurity.com/briefings/global-2026-12-11-david-jones-data-breach",
+    "https://tickernews.co/david-jones-reveals-customer-data-hit-in-cyberattack/",
+    "https://theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+    "https://abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094",
+    "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W",
+    "https://bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services",
+    "https://helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended",
+    "https://sbs.com.au/news/article/australia-post-cyber-attack-data-breach-what-to-know/z1y3j1qj8",
+    "https://newsapp.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+    "https://edition.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites",
+    "https://malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks",
+    "https://thedailyhacker.com/incidents/extendthemes-kubio-supply-chain-attack-2026",
+    "https://infoq.com/news/2026/12/optimizely-malware-attack",
+    "https://edition.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk",
+    "https://unusualwhales.com/news/agco-8-k-ptx-material-cybersecurity-incident-2026-12-07",
+    "https://cisonews.net/incidents/international-bancshares-2026-12",
+    "https://growthengineer.ai/news/radnet-discloses-three-breaches-at-deephealth-eradiology-software"
+  ]
+}
