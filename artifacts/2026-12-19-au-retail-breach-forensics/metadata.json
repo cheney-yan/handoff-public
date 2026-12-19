@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-au-retail-breach-forensics",
+  "title": "澳洲零售与能源公司安全事件的公开核实：Woolworths、Bunnings、Origin / 1Bill（资料截至 2026-12-17）",
+  "date": "2026-12-19",
+  "requested_by": "群友",
+  "chat": "微信群",
+  "sources": [
+    "https://abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
+    "https://abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
+    "https://en.wikipedia.org/wiki/2026_Woolworths_cyber_attacks",
+    "https://bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach",
+    "https://7news.com.au/business/bunnings/bunnings-discovers-further-data-breach-affecting-customer-information-in-cyberattack-c-23295742.amp",
+    "https://originenergy.com.au/about/investors-media/1bill-investigating-cyber-security-incident",
+    "https://dfirwire.com/articles/origin-discloses-1bill-customer-system-access",
+    "https://abc.net.au/news/2026-12-03/dan-murphys-my-dans-customer-information-data-breach/107459406",
+    "https://woolworthsgroup.com.au/au/en/our-newsroom/latest-news/2022/mydeal-data-breach-notification.html"
+  ]
+}

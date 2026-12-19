@@ -8,6 +8,7 @@ polished page; the full (unredacted) bundle lives in the private store.
 - [2026 年 12 月澳大利亚网络安全事件简报：私企、公共机构与政府的应对（截至 2026-12-13）](./artifacts/2026-12-13-au-cyber-response-brief/) — research-analysis
 - [2026 年 11 月以来澳大利亚政府部门与公共机构网络安全事件核实（截至 2026-12-13）](./artifacts/2026-12-13-au-gov-cyber-incidents/) — research-analysis
 - [2026-12-01 至 12-12 公开网络安全事件回顾（防御视角，核实版）](./artifacts/2026-12-12-cyber-incidents-review/) — research-analysis
+- [澳洲零售与能源公司安全事件的公开核实：Woolworths、Bunnings、Origin / 1Bill（资料截至 2026-12-17）](./artifacts/2026-12-19-au-retail-breach-forensics/) — research-analysis
 - [Claude Duet 与 Meta Muse 对比：状态、功能、价格、隐私与选择建议（2026-12-11 核实）](./artifacts/2026-12-11-claude-duet-vs-meta-muse/) — research-analysis
 - [pstack 是怎么工作的（交互式研究页）](./artifacts/2026-12-06-pstack-interactive/) — engineering-prd
 - [Anthropic 与 OpenAI 密码学联合声明核验（2026-12-06）](./artifacts/2026-12-06-anthropic-openai-crypto-joint-statement/) — research-analysis
