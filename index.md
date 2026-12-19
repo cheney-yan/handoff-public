@@ -4,6 +4,7 @@ Published, shareable artifacts exported from AI conversations. Each links to a
 polished page; the full (unredacted) bundle lives in the private store.
 
 ## Artifacts
+- [入侵通常怎么发生，以及每一步怎么拦（防御视角）](./artifacts/2026-12-19-how-intrusions-unfold-defence/) — security-defence
 - [2026 年悉尼圣诞灯路线报告（基准日 2026-12-14）：CBD / 北悉尼已核实，居民街区未确认](./artifacts/2026-12-14-sydney-xmas-lights-routes/) — research-analysis
 - [2026 年 12 月澳大利亚网络安全事件简报：私企、公共机构与政府的应对（截至 2026-12-13）](./artifacts/2026-12-13-au-cyber-response-brief/) — research-analysis
 - [2026 年 11 月以来澳大利亚政府部门与公共机构网络安全事件核实（截至 2026-12-13）](./artifacts/2026-12-13-au-gov-cyber-incidents/) — research-analysis
